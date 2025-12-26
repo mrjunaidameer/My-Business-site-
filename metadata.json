@@ -1,0 +1,23 @@
+
+{
+  "name": "Junaid Ameer Digital",
+  "short_name": "JA Digital",
+  "description": "Premium Custom Web Apps & High-Conversion Portfolios by Junaid Ameer.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "junaid ameer.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "junaid ameer.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "requestFramePermissions": []
+}
